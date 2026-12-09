@@ -18,7 +18,7 @@ run;
 /*提取转化后的变量*/
 data trans_bc;
 merge &data temp_bc;
-keep actarmcd lbstresn t&var;
+keep actarmcd lbstresn &var t&var;
 run;
 
 /*按组排序*/
